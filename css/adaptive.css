@@ -1,0 +1,29 @@
+@media (max-width: 768px) {
+  .header-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .main-nav a {
+    text-align: center;
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .page-title {
+    font-size: 1.8rem;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .hero {
+    padding: 40px 15px;
+  }
+}

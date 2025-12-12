@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Галерея Астафьева Кирилла Андреевича">
+  <meta name="author" content="Астафьев Кирилл Андреевич">
+  <title>Астафьев Кирилл Андреевич — Галерея</title>
+  <!-- Подключение CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/adaptive.css">
+  <!-- Шрифты (рекомендуется) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Галерея</li>
+        </ol>
+      </nav>
+      <nav class="main-nav" aria-label="Основное меню">
+        <ul>
+          <li><a href="index.html" class="nav-link">Главная</a></li>
+          <li><a href="about.html" class="nav-link">О себе</a></li>
+          <li><a href="hobbies.html" class="nav-link">Увлечения</a></li>
+          <li><a href="gallery.html" class="nav-link active">Галерея</a></li>
+          <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="content">
+      <h1 class="page-title">Галерея</h1>
+
+      <section class="gallery-section card">
+        <h2>Тхэквондо и спорт</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/Cherniy poyas.jpg" alt="Кирилл в кимоно с тренером на соревнованиях">
+            <figcaption>На соревнованиях по тхэквондо с тренером — путь к мастерству</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/Medali.jpg" alt="Медали за участие в чемпионате России и СНГ">
+            <figcaption>Медали — результат упорных тренировок и побед на чемпионатах</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="gallery-section card">
+        <h2>Учёба и наука</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/Demid.jpg" alt="Памятник Демидову перед главным корпусом ЯрГУ">
+            <figcaption>Главный корпус Ярославского государственного университета имени П.Г. Демидова</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/Micro.jpg" alt="Работа с электронной схемой и осциллографом">
+            <figcaption>Лабораторная работа: анализ сигналов и тестирование схем</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="gallery-section card">
+        <h2>Музыка и хобби</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/Gitara.jpg" alt="Акустическая гитара">
+            <figcaption>Моя гитара — инструмент для творчества и отдыха</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2025 Астафьев Кирилл Андреевич. Все права защищены.</p>
+    </footer>
+  </div>
+</body>
+</html>
